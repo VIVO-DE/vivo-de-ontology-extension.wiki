@@ -11,13 +11,15 @@ In Planung befinden sich folgende Themen:
 
 Die vivo-de-Ontologie ist Ergebnis eines Abstimmungsprozesses zwischen mehreren Einrichtungen. Hinweise zum [[Abstimmungsprozess]] und zur [[Entwicklung lokaler Erweiterungen]] finden Sie hier.
 
-Dazu gehören im Moment:
+[[Vorschläge für neue Klassen]] werden auf einer eigenen Seite gesammelt.
+
+Im Moment tragen folgende Institutionen zu diesem Projekt bei:
 
 * [Sächsische Landes- und Universitätsbibliothek](http://www.slub-dresden.de/),
 * [Europa-Universität Viadrina Frankfurt (Oder)](https://www.europa-uni.de),
 * [Open Science Lab, Technische Informationsbibliothek Hannover](https://www.tib.eu/de/forschung-entwicklung/open-science/)
 
-Die Verwendung der Ontologie ist eng verknüpft mit
+Die Verwendung der Ontologie ist eng verknüpft und abgestimmt mit
 
 * [VIVO-languages](https://github.com/VIVO-DE/VIVO-languages) mit deutschen Sprachfiles
 * [VIVO-KDSF-Integration](https://github.com/VIVO-DE/VIVO-KDSF-Integration) mit einer Ontologie zur Verwendung des [Kerndatensatz Forschung](http://kerndatensatz-forschung.de/)
