@@ -34,5 +34,9 @@ In der Core-Ontologie stehen folgende Klassen zur Verfügung:
 
 ## Neue Vivo-de-Klassen
 
+Folgende Klassen sind notwendig:
+
 * Fakultät
 * Lehrstuhl
+* [[Zentrale Einrichtung]]
+* [[Einrichtungen mit spezifischer Aufgabe]]
