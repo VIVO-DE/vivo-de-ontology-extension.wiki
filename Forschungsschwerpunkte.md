@@ -17,3 +17,5 @@ Beispiele - Cornell:
 
 * Research Area: http://vivo.cornell.edu/individuallist?vclassId=http%3A%2F%2Fvivo.library.cornell.edu%2Fns%2F0.1%23EpsResearchArea
 * Subject Area: http://vivo.cornell.edu/individuallist?vclassId=http%3A%2F%2Fvivo.library.cornell.edu%2Fns%2F0.1%23RegistrarSubjectArea
+
+Dieses Thema ist für die Kompatibilität mit dem Kerndatensatz Forschung relevant.
