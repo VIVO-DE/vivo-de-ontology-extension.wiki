@@ -1,6 +1,6 @@
 # Datum und Uhrzeit
 
-06.02.2017, Beginn: 15.00 Uhr, Ende: 16.00 Uhr
+27.02.2017, Beginn: 14.00 Uhr, Ende: 15.00 Uhr
 
 # Teilnehmer
 
