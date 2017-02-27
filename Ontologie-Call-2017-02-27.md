@@ -30,7 +30,7 @@ vivo:Department - "Abteilung"
 **Begründung:** Beide Unterorganisationstypen lassen sich weder im Deutschen, noch im Englischen trennscharf von einander unterscheiden. Die hier vorgeschlagene Übertragung gibt die in der englischsprachigen Fassung vorgegebene Unschärfe wieder. Je nach lokalen Erfordernissen können spezifischere Unterklassen erforderlich sein.
 
 # vivo:Laboratory
-***Beschluss:** vivo:Laboratory - "Labor"
+**Beschluss:** vivo:Laboratory - "Labor"
 
 **Begründung:** Die deutsche Bezeichnung Labor gibt nicht jede Facette des englischen Begriffs wieder. In Ermangelung eines besseren Begriffs wird einstweilen mit "Labor" übersetzt.
 
@@ -46,7 +46,7 @@ Alle Vorschläge sollen folgendes Prozedere durchlaufen.
 4. Bei Ablehnung Aufnahme in lokale Ontologie.
 
 Aktuelle Vorschläge:
-* AdministrativeUnit / Administrative Einheit
+* AdministrativeUnit / Administrative Einheit - in Cornell als lokale Klasse schon vorhanden.
 * frapo:SpinOffCompany / Ausgründung (Mapping mit KDSF ist vorgesehen)
 * Archiv 
 * Außeruniversitäre Forschungseinrichtung (AUFE)
