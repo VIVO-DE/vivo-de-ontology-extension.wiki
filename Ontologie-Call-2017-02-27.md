@@ -27,17 +27,17 @@ vivo:Division - "Bereich"
 
 vivo:Department - "Abteilung"
 
-**Begründung:** Beide Unterorganisationstypen lassen sich weder im Deutschen, noch im Englischen trennscharf von einander unterscheiden. Die hier vorgeschlagene Übertragung gibt die in der englischsprachigen Fassung vorgegebene Unschärfe wieder. Je nach lokalen Erfordernissen können spezifischere Unterklassen erforderlich sein.
+**Begründung:** Beide Unterorganisationstypen lassen sich weder im Deutschen, noch im Englischen trennscharf voneinander unterscheiden. Die hier vorgeschlagene Übertragung gibt die in der englischsprachigen Fassung vorgegebene Unschärfe wieder. Je nach lokalen Erfordernissen können spezifischere Unterklassen erforderlich sein.
 
 # vivo:Laboratory
 **Beschluss:** vivo:Laboratory - "Labor"
 
-**Begründung:** Die deutsche Bezeichnung Labor gibt nicht jede Facette des englischen Begriffs wieder. In Ermangelung eines besseren Begriffs wird einstweilen mit "Labor" übersetzt.
+**Begründung:** Die deutsche Bezeichnung "Labor" gibt nicht jede Facette des englischen Begriffs wieder. In Ermangelung eines besseren Begriffs wird einstweilen mit "Labor" übersetzt.
 
 # Arbeitspapier/Forschungsbericht
 Die Klassen sollen getrennt werden
 Arbeitspapier = Working Paper
-Forschungsbericht = Report
+Forschungsbericht = (Technical) Report
 
 # Einführung neuer Organisationseinheiten
 Alle Vorschläge sollen folgendes Prozedere durchlaufen.
