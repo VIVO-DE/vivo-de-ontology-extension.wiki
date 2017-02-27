@@ -34,6 +34,11 @@ vivo:Department - "Abteilung"
 
 **Begründung:** Die deutsche Bezeichnung Labor gibt nicht jede Facette des englischen Begriffs wieder. In Ermangelung eines besseren Begriffs wird einstweilen mit "Labor" übersetzt.
 
+# Arbeitspapier/Forschungsbericht
+Die Klassen sollen getrennt werden
+Arbeitspapier = Working Paper
+Forschungsbericht = Report
+
 # Einführung neuer Organisationseinheiten
 Alle Vorschläge sollen folgendes Prozedere durchlaufen.
 
