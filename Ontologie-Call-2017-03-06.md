@@ -65,7 +65,7 @@ Es gibt in VIVO zwar :GovernmentAgency (A unit of government responsible for ove
               _frapo:NonForProfitOrganization rdfs:label "Gemeinnützige Organisation"@de-De ._
                 alternativ: _"Non-Profit-Organisation"@de-DE ._
 
-### Definition der Begriff **Division **und **Department **in FRAPO (Funding, Research Administration and Projects Ontology, http://purl.org/cerif/frapo/)
+### Definition der Begriff **Division** und **Department** in FRAPO (Funding, Research Administration and Projects Ontology, http://purl.org/cerif/frapo/)
 
 * Division -  "A grouping of similar departments within a larger organization. In the university context, also known as a school or a faculty, for example the Humanities Division, the Mathematics Faculty, or the School of Medicine." 
 * Department - "A department or sub-section within a larger organization, for example a university academic department."
