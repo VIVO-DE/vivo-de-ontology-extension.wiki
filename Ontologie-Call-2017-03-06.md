@@ -12,10 +12,14 @@ Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Wal
 * Fragen: 
      * URIs für Instanzen? (TW)
      * In dem Fall muss eventuell eine weitere Faux Property mit dem Range bspw. xy:Forschungsfeld erstellt werden. (TW)
+
 ### Kurzer Bericht über Ontology Improvement Call
+
 * Bis wurde keine konkrete Vorgehensweise herausgearbeitet.
 * Der Call soll regelmäßig (jeden zweiten Montag um 17.OO Uhr (MEZ) stattfinden)
+
 ### Abbildung der kdsf:Promotion, kdsf:Habilitation
+
 * Lösung in der **vivo-de**: 
                         _vivo-de:Promotion rdfs:subClassOf vivo:Project_ .
                        _vivo-de:Habilitation rdfs:subClassOf vivo:Project _.
@@ -25,18 +29,24 @@ Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Wal
                  _kdsf:Qualifizierungsverfahren rdfs:subClass vivo:EducationalProcess_ .
 * kdsf:Habilitation und kdsf:Promotion werden zunächst als die Unterklasse von vivo:Project und als Unterklasse kdsf:Qualifizierungsverfahren erfasst. kdsf:Qualifizierungsverfahren soll als äquivalent zu vivo:EducationalProcess gesetzt werden. Die Funktionsweise der genannten Optionen wird zunächst getestet.
 * Fragen: Mapping auf vivo-de nicht klar. (TW)
+
 ### Abbildung der Drittmittel- und eigenfinanzierte Projekte in VIVO.
+
 * vivo:Grant kann nicht die Projekte abbilden, da die Klasse inhaltlich nicht geeignet ist.
 * vivo:Project ist zu generisch; Definition aus VIVO: "An endeavor, frequently collaborative, that occurs over a finite period of time and is intended to achieve a particular aim".
 * obo:ERO_0000014 (ResearchProject) hat den Funding-Aspekt (CH); Definition aus VIVO: "A funded collection of investigations as described in a research proposal." 
 * Funding umfasst sowohl Drittmittel als auch institutionelle Mittel, deshalb kann und soll die Klasse sowohl für Drittmittel- als auch für eigenfinanzierte Projekte verwendet werden.
+
 ### Abbildung und Mapping von kdsf:Qualifikationsschrift, kdsf:Dissertation, kdsf:Habilitationschrift
+
 * Lösung in der vivo-de: 
                       _vivo-de:Qualifikationsschrift rdfs:subClassOf bibo:Thesis ._
                       _vivo-de:Dissertation rdfs:subClassOf vivo-de:Qualifikationsschrift ._
                       _vivo-de:Habilitationsschrift rdfs:subClassOf vivo-de:Qualifikationsschrift ._ 
 * Keine Einwände, die oben genannten KDSF-Klassen ähnlich zu gestalten und auf vivo-de zu mappen. 
-### Einführung neuer Organisationseinheiten:        
+
+### Einführung neuer Organisationseinheiten:    
+    
 * frapo:SpinOffCompany - Vorschlag an VIVO-Core
    * Definition aus FRAPO (http://www.sparontologies.net/ontologies/frapo/source.html#d4e3103) : 
 "Spin-Off Company -  A company that has been established by a university or research institute to mature and market the results of research conducted at that research institution"
@@ -56,6 +66,7 @@ Es gibt in VIVO zwar :GovernmentAgency (A unit of government responsible for ove
                 alternativ: _"Non-Profit-Organisation"@de-DE ._
 
 ### Definition der Begriff **Division **und **Department **in FRAPO (Funding, Research Administration and Projects Ontology, http://purl.org/cerif/frapo/)
+
 * Division -  "A grouping of similar departments within a larger organization. In the university context, also known as a school or a faculty, for example the Humanities Division, the Mathematics Faculty, or the School of Medicine." 
 * Department - "A department or sub-section within a larger organization, for example a university academic department."
 * Es soll ein Vorschlag, um die Definition von Division zu präzisieren, an die VIVO-Core gemacht werden. Die FRAPO-Definition soll als Verweis / Beispiel dienen.
