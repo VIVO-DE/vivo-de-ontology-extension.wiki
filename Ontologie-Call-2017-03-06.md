@@ -9,7 +9,7 @@ Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Wal
 * Für [destatis-Fächer](https://www.destatis.de/DE/Methoden/Klassifikationen/BildungKultur/StudentenPruefungsstatistik.pdf?__blob=publicationFile) und für lokale Systematiken sollen eigene Klassen erstellt werden. (CH) 
 * Datei mit Instanzen für die Fächersystematik wird von OSL erstellt. (CH)
 * Fragen: 
-     * URIs für Instanzen? (TW)
+     * Welche URIs wollen wir für Instanzen verwenden? VIVO-generierte URIs oder auch, wenn vorhanden, die URIs aus GND / STW oder anderen Vokabularen und Thesauri?   (TW)
      * In dem Fall muss eventuell eine weitere Faux Property mit dem Range bspw. xy:Forschungsfeld erstellt werden. (TW)
 
 ### Kurzer Bericht über Ontology Improvement Call
