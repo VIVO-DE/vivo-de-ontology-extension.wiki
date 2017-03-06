@@ -6,7 +6,7 @@ Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Wal
 ### Abbildung der Themenschwerpunkte, Forschungsfelder, Forschungsgebiete, Fächer. 
 * Übliche Vorgehensweise: _:xy  research Area/ vivo:subjectArea skos:Concept_  
 * Bei der definierten Forschungsfeldliste / Fächersystematik - Die Klasse mit Instanzen - Forschungsfeldern / Themenschwerpunkten /Fächern wird angelegt und als Unterklasse von skos:Concept definiert. 
-* Für destatis-Fächer und für lokale Systematiken sollen eigene Klassen erstellt werden. (CH) 
+* Für [destatis-Fächer](https://www.destatis.de/DE/Methoden/Klassifikationen/BildungKultur/StudentenPruefungsstatistik.pdf?__blob=publicationFile) und für lokale Systematiken sollen eigene Klassen erstellt werden. (CH) 
 * Datei mit Instanzen für die Fächersystematik wird von OSL erstellt. (CH)
 * Fragen: 
      * URIs für Instanzen? (TW)
@@ -14,7 +14,7 @@ Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Wal
 
 ### Kurzer Bericht über Ontology Improvement Call
 
-* Bis wurde keine konkrete Vorgehensweise herausgearbeitet.
+* Bis wurde keine konkrete Vorgehensweise für die weitere Arbeit an der VIVO-ISF-Ontologie herausgearbeitet.
 * Der Call soll regelmäßig (jeden zweiten Montag um 17.OO Uhr (MEZ)) stattfinden
 
 ### Abbildung der kdsf:Promotion, kdsf:Habilitation
