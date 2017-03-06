@@ -51,7 +51,7 @@ Alle Vorschläge sollen folgendes Prozedere durchlaufen.
 4. Bei Ablehnung Aufnahme in lokale Ontologie.
 
 Aktuelle Vorschläge:
-* AdministrativeUnit / Administrative Einheit - in Cornell als lokale Klasse schon vorhanden.
+* AdministrativeUnit / Administrative Einheit - in Cornell und TAMU als lokale Klasse schon vorhanden.
 * frapo:SpinOffCompany / Ausgründung (Mapping mit KDSF ist vorgesehen)
 * Archiv 
 * Außeruniversitäre Forschungseinrichtung (AUFE)
