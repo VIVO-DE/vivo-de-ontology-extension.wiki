@@ -1,4 +1,4 @@
-## Datum un Uhrzeit
+## Datum und Uhrzeit
 06.03.2017, Beginn: 10.00 Uhr, Ende: 11.00 Uhr
 ## Teilnehmer
 Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Walther - TW 
