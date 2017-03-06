@@ -1,5 +1,4 @@
 # Ontologie Call 2017 03 06 
-## Datum
-### Teilnehmer
+## Datum un Uhrzeit
+## Teilnehmer
 ### Agenda
-### Diskussionspunkte
