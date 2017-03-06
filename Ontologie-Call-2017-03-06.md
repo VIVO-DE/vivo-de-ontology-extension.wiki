@@ -27,7 +27,7 @@ Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Wal
                   _kdsf:Habilitation rdfs:subClassOf kdsf:Qualifizierungsverfahren_ .
                  _kdsf:Qualifizierungsverfahren rdfs:subClass vivo:EducationalProcess_ .
 * kdsf:Habilitation und kdsf:Promotion werden zunächst als die Unterklasse von vivo:Project und als Unterklasse kdsf:Qualifizierungsverfahren erfasst. kdsf:Qualifizierungsverfahren soll als äquivalent zu vivo:EducationalProcess gesetzt werden. Die Funktionsweise der genannten Optionen wird zunächst getestet.
-* Fragen: Mapping auf vivo-de nicht klar. (TW)
+* Fragen: Mapping auf vivo-de-Klassen wurde nicht thematisiert. (TW)
 
 ### Abbildung der Drittmittel- und eigenfinanzierte Projekte in VIVO.
 
@@ -42,7 +42,7 @@ Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Wal
                       _vivo-de:Qualifikationsschrift rdfs:subClassOf bibo:Thesis ._
                       _vivo-de:Dissertation rdfs:subClassOf vivo-de:Qualifikationsschrift ._
                       _vivo-de:Habilitationsschrift rdfs:subClassOf vivo-de:Qualifikationsschrift ._ 
-* Keine Einwände, die oben genannten KDSF-Klassen ähnlich zu gestalten und auf vivo-de zu mappen. 
+* Es gibt keine Einwände, die oben genannten KDSF-Klassen ähnlich zu gestalten und auf vivo-de zu mappen. 
 
 ### Einführung neuer Organisationseinheiten:    
     
