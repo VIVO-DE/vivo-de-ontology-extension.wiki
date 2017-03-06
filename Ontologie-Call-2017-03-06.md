@@ -1,4 +1,3 @@
-# Ontologie Call 2017 03 06 
 ## Datum un Uhrzeit
 06.03.2017, Beginn: 10.00 Uhr, Ende: 11.00 Uhr
 ## Teilnehmer
