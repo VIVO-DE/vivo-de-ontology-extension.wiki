@@ -5,7 +5,7 @@
 Christian Hauschke - CH; Anna Kasprzik - AK; Kilian Schmidtner - KS; Tatiana Walther - TW 
 ## Agenda
 ### Abbildung der Themenschwerpunkte, Forschungsfelder, Forschungsgebiete, Fächer. 
-* Übliche Vorgehensweise: :xy  research Area/ vivo:subjectArea skos:Concept  
+* Übliche Vorgehensweise: _:xy  research Area/ vivo:subjectArea skos:Concept_  
 * Bei der definierten Forschungsfeldliste / Fächersystematik - Die Klasse mit Instanzen - Forschungsfeldern / Themenschwerpunkten /Fächern wird angelegt und als Unterklasse von skos:Concept definiert. 
 * Für destatis-Fächer und für lokale Systematiken sollen eigene Klassen erstellt werden. (CH) 
 * Datei mit Instanzen für die Fächersystematik wird von OSL erstellt. (CH)
