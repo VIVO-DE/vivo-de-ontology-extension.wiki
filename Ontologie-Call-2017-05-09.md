@@ -6,7 +6,7 @@ Christian Hauschke - CH; Anna Kasprzik - AK; Stefan Wolff - SW; Tatiana Walther 
 ## Bericht von dem VIVO Ontology Improvement 
 (https://wiki.duraspace.org/display/VIVO/Ontology+Improvement+Task+Force )  - CH
 ## Überführung der Fächerklassifikationen von Destatis ins RDF-Format für die Anwendung in VIVO
-Die Fächerklassifikation von Destatis wurde bis jetzt noch nicht ins RDF konvertiert, da es keine klare Äußerung seitens des Statistischen Bundesamts zur Nutzung der Fächerklassifikation gegeben hat. Die Zuständigen verweisen auf das Copyright Vermerk auf der Webseite. Die Frage wird an die TIB-Justiziare weitergegeben.
+Die Fächerklassifikation von Destatis wurde bis jetzt noch nicht ins RDF konvertiert, da es keine klare Äußerung seitens des Statistischen Bundesamts zur Nutzung der Fächerklassifikation gegeben hat. Es wird auf das Copyright Vermerk auf der Webseite verwiesen. Die Frage muss zunächst mit den zuständigen Fachleuten geklärt werden.
 ## COAR-URIs für die Zugriffsrechte nach KDSF
 Nach KDSF sollte die Abbildung der Zugriffsrechte bei den Publikationen entlang der OpenAire-Guidelines erfolgen. Die OpenAire-Guidelines verweisen wiederum auf die Nutzung der Konzepte aus dem  info:eu-repo-Access-Terms vocabulary. Die Pflege von dem Vokabular wie auch von anderen ehemaligen info:eu-repo-Vokabularen wurde vor Kurzem vom COAR ([Confederation of Open Access Repositories](https://www.coar-repositories.org/)) übernommen. Die vier Zugriffs-Modi enrhielten URIs, mit denen sie auch in VIVO benutzt werden können. Der Access Mode "Closed Access" wurde zu "Metadata only access" modifiziert. Die Access-Konzepte wurden entsprechend in die KDSF-VIVO-Extension übernommen.    
 ## vivo:Grant vs. obo:ResearchProject
