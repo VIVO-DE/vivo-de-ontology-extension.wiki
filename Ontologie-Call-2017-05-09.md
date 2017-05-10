@@ -3,7 +3,7 @@
 # Teilnehmer
 Christian Hauschke - CH; Anna Kasprzik - AK; Stefan Wolff - SW; Tatiana Walther - TW
 # Agenda
-## Bericht aus der https://wiki.duraspace.org/display/VIVO/Ontology+Improvement+Task+Force (VIVO Ontology Improvement)  - CH
+## Bericht von dem VIVO Ontology Improvement ## ## (https://wiki.duraspace.org/display/VIVO/Ontology+Improvement+Task+Force )  - CH
 ## Überführung der Fächerklassifikationen von Destatis ins RDF-Format für die Anwendung in VIVO - CH
 Die Fächerklassifikation von Destatis wurde bis jetzt noch nicht ins RDF konvertiert, da es keine klare Äußerung seitens des Statistischen Bundesamts zur Nutzung der Fächerklassifikation gegeben hat. Die Zuständigen verweisen auf das Copyright Vermerk auf der Webseite. Die Frage wird an die TIB-Justiziare weitergegeben.
 ## COAR-URIs für die Zugriffsrechte nach KDSF - TW
