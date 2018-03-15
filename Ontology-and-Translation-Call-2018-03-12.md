@@ -56,24 +56,35 @@ Aktuell kann die Verknüpfung owl:sameAs in VIVO genutzt werden, um zwei Dinge (
 
 Mögliche Änderungswünsche für VIVO:
 Identifier (falls URI) sollten als sameAs-Verknüpfungen erfasst werden können, ohne dass die Zielobjekte in VIVO angelegt werden müssen. VIVO sollte sameAs-Verknüpfung in der Oberfläche als solche verarbeiten. Ein abschließender Konsens zu dieser Frage ist noch nicht gefunden.
+
 ## Re-Modellierung / Änderung der Labels von VIVO-DE-Klassen
 * vivo-de:Dissertation
 FaBiO (The FRBR-Aligned Bibliographic Ontology - [https://sparontologies.github.io/fabio/current/fabio.html#d4e2040](https://sparontologies.github.io/fabio/current/fabio.html#d4e2040)), welche in VIVO bereits benutzt wird, enthält die Klassen fabio:BachelorsThesis, fabio:DoctoralThesis (welche inhaltlich der vivo-de:Dissertation entspricht) und fabio:MasterThesis. Die Klassen können aus FaBiO übernommen werden. Der Vorschlag an VIVO Core ist bereits erfolgt. ([s. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/10))
+
 SW: Wird bei dieser Modellierung bibo:Thesis nicht mehr verwendet? Was ist mit fabio:Thesis?
+
 TW: Die o. g. Spezifizierungen der Abschlussarbeiten würden als Unterklassen an bibo:Thesis angehängt. fabio:Thesis muss nicht übernommen werden.
+
 * vivo-de:Habilitationsschrift 
 Zur Diskussion steht die englisch-sprachige Bezeichnung der Klasse Habilitationsschrift. Aktuell ist es vivo-de:Habilitationsschrift rdfs:label "Habilitationsschrift (de)"@en . Vorschlag: die Bezeichnung in "Habilitation thesis"@en umbenennen. [S. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/7)
 * vivo-de:Promotion
 Zur Diskussion steht vivo-de:Promotion, die aktuell als  rdfs:subClassOf vivo:Project modelliert wird. Vorschlag: die vivo-de:Promotion rdfs:subClassOf vivo:EducationalProcess. Die dazu gehörigen Properties wie z.B. degree earned scheinen besser zu passen, als die von vivo:Project. [S. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/9)
+
 TW: Wenn Promotion als ein Vorhaben betrachtet wird, würde Educational Process, was ein Prozess impliziert, trotzdem passen?
-AK: Promotion ist sowohl ein Vorhaben als auch ein Prozess und hat auch Ergebnisse - earned Degree z.B. Daher würde Educational Process auch passen. 
+
+AK: Promotion ist sowohl ein Vorhaben als auch ein Prozess und hat auch Ergebnisse - earned Degree z.B. Daher würde Educational Process auch passen.
+ 
 ## Versionierung / Umgang mit Änderungen
 Wie soll es mit den Änderungen in der Ontologie umgegangen werden? Bedarf es einer neuen Version? Wie umfassend und inhaltlich tiefgreifend müssen die Änderungen sein, damit eine neue Version notwendig wird?
+
 SW: Da die Änderungen neue Klassen u. A. enthalten, muss ein neuer Release erfolgen.
-AK: Versionierung impliziert auch, dass die Ontologie gemeinsam verabschiedet und veröffentlicht wurde. Z. B. auf einem Workshop o.Ä. 
+
+AK: Versionierung impliziert auch, dass die Ontologie gemeinsam verabschiedet und veröffentlicht wurde. Z. B. auf einem Workshop o.Ä.
+ 
 TW: VIVO-DE wurde aber nicht von der ganzen deutschen VIVO-Community gemeinsam verabschiedet. Wenn es mehr VIVO-User und -Betreiber in Deutschland gibt, dann wird es notwendig sein, die Erweiterung allen vorzustellen und gemeinsam diskutieren lassen. Eine Dokumentation im Web mit Angabe von Versionen wäre hilfreich.
-AK: Eine Mini-Dokumentation mit Widoco à la  W3C oder in Vocol.  
-AK: Die VIVO-DE kann auf dem VIVO-DE Workshop vorgestellt und diskutiert werden.
+
+AK: Eine Mini-Dokumentation mit Widoco à la  W3C oder in Vocol. Die VIVO-DE kann auf dem VIVO-DE Workshop vorgestellt und diskutiert werden.
+
 # Übersetzung
 Zur Diskussion steht Umsetzung folgender GitHub-Issues: 
 * bibo:edition, bibo:issue
