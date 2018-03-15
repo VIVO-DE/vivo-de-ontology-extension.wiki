@@ -63,7 +63,7 @@ TW: Die o. g. Spezifizierungen der Abschlussarbeiten würden als Unterklassen an
 * vivo-de:Habilitationsschrift 
 Zur Diskussion steht die englisch-sprachige Bezeichnung der Klasse Habilitationsschrift. Aktuell ist es vivo-de:Habilitationsschrift rdfs:label "Habilitationsschrift (de)"@en . Vorschlag: die Bezeichnung in "Habilitation thesis"@en umbenennen. [S. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/7)
 * vivo-de:Promotion
-Zur Diskussion steht vivo-de:Promotion, die aktuell als  rdfs:subClassOf vivo:Project modelliert wird. Vorschlag: die vivo-de:Promotion rdfs:subClassOf vivo:EducationalProcess. Die dazu gehörigen Properties wie z.B. degree earned scheinen besser zu passen, als die von vivo:Project.[s. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/9)
+Zur Diskussion steht vivo-de:Promotion, die aktuell als  rdfs:subClassOf vivo:Project modelliert wird. Vorschlag: die vivo-de:Promotion rdfs:subClassOf vivo:EducationalProcess. Die dazu gehörigen Properties wie z.B. degree earned scheinen besser zu passen, als die von vivo:Project. [S. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/9)
 TW: Wenn Promotion als ein Vorhaben betrachtet wird, würde Educational Process, was ein Prozess impliziert, trotzdem passen?
 AK: Promotion ist sowohl ein Vorhaben als auch ein Prozess und hat auch Ergebnisse - earned Degree z.B. Daher würde Educational Process auch passen. 
 ## Versionierung / Umgang mit Änderungen
