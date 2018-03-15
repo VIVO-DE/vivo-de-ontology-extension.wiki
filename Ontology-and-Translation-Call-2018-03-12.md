@@ -83,4 +83,6 @@ Zur Diskussion steht Umsetzung folgender GitHub-Issues:
 2. Die vorgeschlagene Änderungen der Re-Modellierung und Umbenennung der o. g. Klassen wurden angenommen.
 3. Die neue Version der VIVO-DE, die  die besprochenen Änderungen enthalten soll in die VIVO-DE Ontologie wird als ein neuer Release der Ontologie betrachtet und muss als solches auf GitHub veröffentlicht werden. 
 4. Die Änderungsvorschläge zur o. g. Übersetzungen wurden angenommen.
+
+
 Das Protokoll samt Kommentare siehe unter [https://docs.google.com/document/d/1IbCQdFiQ6FKujC8raM0C8y8Vj7mTICEmdhshrmLbjbc/edit#](https://docs.google.com/document/d/1IbCQdFiQ6FKujC8raM0C8y8Vj7mTICEmdhshrmLbjbc/edit#)
