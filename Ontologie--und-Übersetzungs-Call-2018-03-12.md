@@ -94,7 +94,7 @@ Zur Diskussion steht Umsetzung folgender GitHub-Issues:
 * vcard:Date
 * FeaturedIn
 * outreach Overview
-* reportId
+* vivo:reportId
 # Zusammenfassung
 1. Der Einsatz von owl:sameAs zum Verknüpfen von Entitäten mit verschiedenen GND-, VIAF- und anderen Identifikatoren wird als Improvement Request an das VIVO Projekt / VIVO Ontology Improvement Task Force weitergegeben.
 2. Die vorgeschlagene Änderungen der Re-Modellierung und Umbenennung der o. g. Klassen wurden angenommen.
