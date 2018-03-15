@@ -44,6 +44,7 @@ TW:
 * Wikidata-ID
 * * Domain
 * * Range
+
 Vorschlag von SW: Die Verknüpfung von owl:sameAs nutzen, statt die Identifier als Datatype Properties anzulegen. 
 TW: Aktuell kann die Verknüpfung owl:sameAs in VIVO genutzt werden, um zwei Dinge (zwei Individuen vom Typ owl:Thing) als identisch zu deklarieren. Dabei müssen die Entitäten in VIVO sein oder sie werden angelegt, sodass die Daten unnötig aufgebläht werden. Besser wäre, wenn die Beziehung nach außen führen würde und direkt zu den Entitäten der GND / VIAF o. A. verknüpfen würde.
 Mögliche Änderungswünsche für VIVO:
