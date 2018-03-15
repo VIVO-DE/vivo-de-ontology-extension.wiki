@@ -61,7 +61,7 @@ FaBiO (The FRBR-Aligned Bibliographic Ontology), welche in VIVO bereits benutzt 
 SW: Wird bei dieser Modellierung bibo:Thesis nicht mehr verwendet? Was ist mit fabio:Thesis?
 TW: Die o. g. Spezifizierungen der Abschlussarbeiten würden als Unterklassen an bibo:Thesis angehängt. fabio:Thesis muss nicht übernommen werden.
 * vivo-de:Habilitationsschrift 
-Zur Diskussion steht die englisch-sprachige Bezeichnung der Klasse Habilitationsschrift. (Siehe Issue auf GitHub) Aktuell ist es vivo-de:Habilitationsschrift rdfs:label "Habilitationsschrift (de)"@en . Vorschlag: die Bezeichnung in "Habilitation thesis"@en umbenennen. 
+Zur Diskussion steht die englisch-sprachige Bezeichnung der Klasse Habilitationsschrift. ([s. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/10)) Aktuell ist es vivo-de:Habilitationsschrift rdfs:label "Habilitationsschrift (de)"@en . Vorschlag: die Bezeichnung in "Habilitation thesis"@en umbenennen. 
 * vivo-de:Promotion
 Zur Diskussion steht vivo-de:Promotion, die aktuell als  rdfs:subClassOf vivo:Project modelliert wird. (Siehe [siehe Issue auf GitHub](https://sparontologies.github.io/fabio/current/fabio.html#d4e2040)) Vorschlag: die vivo-de:Promotion rdfs:subClassOf vivo:EducationalProcess. Die dazu gehörigen Properties wie z.B. degree earned scheinen besser zu passen, als die von vivo:Project.
 TW: Wenn Promotion als ein Vorhaben betrachtet wird, würde Educational Process, was ein Prozess impliziert, trotzdem passen?
@@ -89,9 +89,9 @@ Zur Diskussion steht Umsetzung folgender GitHub-Issues:
 3. Die neue Version der VIVO-DE, die  die besprochenen Änderungen enthalten soll in die VIVO-DE Ontologie wird als ein neuer Release der Ontologie betrachtet und muss als solches auf GitHub veröffentlicht werden. 
 4. Die Änderungsvorschläge zur o. g. Übersetzungen wurden angenommen.
 # Todos
-TW: Änderungen in die VIVO-DE Ontologie einpflegen und daraus auf dem GitHub einen neuen Release machen.
-TW: Änderungen in die Übersetzung einpflegen.
-SW: Ticket / Issue erstellen für die bessere Nutzung von owl:sameAs 
+1. TW: Änderungen in die VIVO-DE Ontologie einpflegen und daraus auf dem GitHub einen neuen Release machen.
+2. TW: Änderungen in die Übersetzung einpflegen.
+3. SW: Ticket / Issue erstellen für die bessere Nutzung von owl:sameAs 
 
 
 Das Protokoll samt Kommentare siehe unter [https://docs.google.com/document/d/1IbCQdFiQ6FKujC8raM0C8y8Vj7mTICEmdhshrmLbjbc/edit#](https://docs.google.com/document/d/1IbCQdFiQ6FKujC8raM0C8y8Vj7mTICEmdhshrmLbjbc/edit#)
