@@ -6,12 +6,12 @@ Stefan Wolff - SW
 Anna Kasprzik - AK
 # Agenda
 1. Ontologie
-1.1. Informationen aus der Ontology Improvement Task Force
-1.1.1. Konsolidierung der Ontologie-Files
-1.1.2. Darstellung des geplanten Prozesses zur Ontologie-Entwicklung
-1.2. Einführung zusätzlicher ID-Properties
-1.3. Re-Modellierung / Änderung der Labels von VIVO-DE-Klassen
-1.4. Versionierung / Umgang mit Änderungen
+* Informationen aus der Ontology Improvement Task Force
+* * Konsolidierung der Ontologie-Files
+* * Darstellung des geplanten Prozesses zur Ontologie-Entwicklung
+* Einführung zusätzlicher ID-Properties
+* Re-Modellierung / Änderung der Labels von VIVO-DE-Klassen
+* Versionierung / Umgang mit Änderungen
 2. Übersetzung
 3. Zusammenfassung
 4. Todos
