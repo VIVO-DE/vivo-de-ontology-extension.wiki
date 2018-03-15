@@ -18,13 +18,17 @@ Anna Kasprzik - AK
 # Ontologie
 ## Informationen aus der Ontology Improvement Task Force
 ### Konsolidierung der Ontologie-Files 
+
 TW:
+
 Es wurden zwei neue Dateien in tbox/filegraph erstellt: filegraph.owl und ApplicationConfig.owl. Alle Ontologie-Dateien wurden zusammengeführt zu filegraph.owl. Alle Anwendungskonfigurationsdateien - zusammengeführt zu ApplicationConfig.owl. owl:NamedIndividuals wurden aus dem filegraph.owl gelöscht, da sie bereits in der abox vorhanden sind. Labels wurden aus dem initialTBoxAnnotations.n3 ins filegraph.owl verschoben. additionalHiding.n3 und initialTBoxAnnotations.n3 wurden gelöscht. Annotationen aus den beiden o. g. Dateien wurden ins vitroannotations.n3 gemerged. (s. [https://wiki.duraspace.org/display/VIVO/2018-01-23+Ontology+Improvement+Meeting](https://wiki.duraspace.org/display/VIVO/2018-01-23+Ontology+Improvement+Meeting))
 Application configuration ontology (s. [https://docs.google.com/document/d/1LOZciNkkjxpLQ9-SCJyAQtdt4Lxrh6KcQ5bKr7_nYJ8/edit#heading=h.seou7h3mx0jt](https://docs.google.com/document/d/1LOZciNkkjxpLQ9-SCJyAQtdt4Lxrh6KcQ5bKr7_nYJ8/edit#heading=h.seou7h3mx0jt) ) - scheint keine wirkliche Ontologie zu sein. Einige Statements mit den Properties aus dem Namespace wurden in den übrigen Dateien gefunden. 
 Im Zuge der Restrukturierung werden die im VIVO-Datenmodell vorhandenen Ontologien und Namensräume geprüft. 
 ### Darstellung des geplanten Prozesses zur Ontologie-Entwicklung 
-(Protokoll des letzten Ontology Improvement Calls - [https://wiki.duraspace.org/display/VIVO/2018-03-06+Ontology+Improvement+Call](https://wiki.duraspace.org/display/VIVO/2018-03-06+Ontology+Improvement+Call) ) 
+(Protokoll des letzten Ontology Improvement Calls - [https://wiki.duraspace.org/display/VIVO/2018-03-06+Ontology+Improvement+Call](https://wiki.duraspace.org/display/VIVO/2018-03-06+Ontology+Improvement+Call))
+ 
 TW:
+
 * Die neue Dateien-Struktur soll weiterhin getestet werden. In zwei Wochen ca. gibt es einen Pull Request. 
 * Zusätzliche Klassen können nun zum Datenmodell hinzugefügt werden. Der Workflow: 
 * * erstelle einen JIRA-Ticket (oder GitHub issue)
