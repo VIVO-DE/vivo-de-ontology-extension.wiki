@@ -66,7 +66,7 @@ Wie soll es mit den Änderungen in der Ontologie umgegangen werden? Bedarf es ei
 SW: Da die Änderungen neue Klassen u. A. enthalten, muss ein neuer Release erfolgen.
 AK: Versionierung impliziert auch, dass die Ontologie gemeinsam verabschiedet und veröffentlicht wurde. Z. B. auf einem Workshop o.Ä. 
 TW: VIVO-DE wurde aber nicht von der ganzen deutschen VIVO-Community gemeinsam verabschiedet. Wenn es mehr VIVO-User und -Betreiber in Deutschland gibt, dann wird es notwendig sein, die Erweiterung allen vorzustellen und gemeinsam diskutieren lassen. Eine Dokumentation im Web mit Angabe von Versionen wäre hilfreich.
-AK: Eine Mini-Dokumentation mit Widoco à la  W3S oder in Vocol.  
+AK: Eine Mini-Dokumentation mit Widoco à la  W3C oder in Vocol.  
 AK: Die VIVO-DE kann auf dem VIVO-DE Workshop vorgestellt und diskutiert werden.
 # Übersetzung
 Zur Diskussion steht Umsetzung folgender GitHub-Issues: 
