@@ -4,7 +4,7 @@
 Tatiana Walther - TW
 Stefan Wolff - SW
 Anna Kasprzik - AK
-#Agenda
+# Agenda
 1. Ontologie
 1.1. Informationen aus der Ontology Improvement Task Force
 1.1.1. Konsolidierung der Ontologie-Files
