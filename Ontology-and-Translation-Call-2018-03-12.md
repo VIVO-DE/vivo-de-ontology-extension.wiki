@@ -106,4 +106,4 @@ Zur Diskussion steht Umsetzung folgender GitHub-Issues:
 3. SW: Ticket / Issue erstellen für die bessere Nutzung von owl:sameAs 
 
 
-Das Protokoll samt Kommentare s. u. [https://docs.google.com/document/d/1IbCQdFiQ6FKujC8raM0C8y8Vj7mTICEmdhshrmLbjbc/edit#](https://docs.google.com/document/d/1IbCQdFiQ6FKujC8raM0C8y8Vj7mTICEmdhshrmLbjbc/edit#)
+Das Protokoll samt Kommentare siehe auch unter [https://docs.google.com/document/d/1IbCQdFiQ6FKujC8raM0C8y8Vj7mTICEmdhshrmLbjbc/edit#](https://docs.google.com/document/d/1IbCQdFiQ6FKujC8raM0C8y8Vj7mTICEmdhshrmLbjbc/edit#)
