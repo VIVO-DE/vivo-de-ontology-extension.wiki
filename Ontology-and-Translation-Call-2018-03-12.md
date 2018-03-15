@@ -53,6 +53,7 @@ Vorschlag von SW:
 Die Verknüpfung von owl:sameAs nutzen, statt die Identifier als Datatype Properties anzulegen. 
 TW: 
 Aktuell kann die Verknüpfung owl:sameAs in VIVO genutzt werden, um zwei Dinge (zwei Individuen vom Typ owl:Thing) als identisch zu deklarieren. Dabei müssen die Entitäten in VIVO sein oder sie werden angelegt, sodass die Daten unnötig aufgebläht werden. Besser wäre, wenn die Beziehung nach außen führen würde und direkt zu den Entitäten der GND / VIAF o. A. verknüpfen würde.
+
 Mögliche Änderungswünsche für VIVO:
 Identifier (falls URI) sollten als sameAs-Verknüpfungen erfasst werden können, ohne dass die Zielobjekte in VIVO angelegt werden müssen. VIVO sollte sameAs-Verknüpfung in der Oberfläche als solche verarbeiten. Ein abschließender Konsens zu dieser Frage ist noch nicht gefunden.
 ## Re-Modellierung / Änderung der Labels von VIVO-DE-Klassen
