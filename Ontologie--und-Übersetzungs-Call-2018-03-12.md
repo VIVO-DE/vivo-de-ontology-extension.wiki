@@ -59,15 +59,18 @@ Identifier (falls URI) sollten als sameAs-Verknüpfungen erfasst werden können,
 
 ## Re-Modellierung / Änderung der Labels von VIVO-DE-Klassen
 * vivo-de:Dissertation
+
 FaBiO (The FRBR-Aligned Bibliographic Ontology - [https://sparontologies.github.io/fabio/current/fabio.html#d4e2040](https://sparontologies.github.io/fabio/current/fabio.html#d4e2040)), welche in VIVO bereits benutzt wird, enthält die Klassen fabio:BachelorsThesis, fabio:DoctoralThesis (welche inhaltlich der vivo-de:Dissertation entspricht) und fabio:MasterThesis. Die Klassen können aus FaBiO übernommen werden. Der Vorschlag an VIVO Core ist bereits erfolgt. ([s. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/10))
 
 SW: Wird bei dieser Modellierung bibo:Thesis nicht mehr verwendet? Was ist mit fabio:Thesis?
 
 TW: Die o. g. Spezifizierungen der Abschlussarbeiten würden als Unterklassen an bibo:Thesis angehängt. fabio:Thesis muss nicht übernommen werden.
 
-* vivo-de:Habilitationsschrift 
+* vivo-de:Habilitationsschrift
+ 
 Zur Diskussion steht die englisch-sprachige Bezeichnung der Klasse Habilitationsschrift. Aktuell ist es vivo-de:Habilitationsschrift rdfs:label "Habilitationsschrift (de)"@en . Vorschlag: die Bezeichnung in "Habilitation thesis"@en umbenennen. [S. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/7)
 * vivo-de:Promotion
+
 Zur Diskussion steht vivo-de:Promotion, die aktuell als  rdfs:subClassOf vivo:Project modelliert wird. Vorschlag: die vivo-de:Promotion rdfs:subClassOf vivo:EducationalProcess. Die dazu gehörigen Properties wie z.B. degree earned scheinen besser zu passen, als die von vivo:Project. [S. Issue auf GitHub](https://github.com/VIVO-DE/vivo-de-ontology-extension/issues/9)
 
 TW: Wenn Promotion als ein Vorhaben betrachtet wird, würde Educational Process, was ein Prozess impliziert, trotzdem passen?
